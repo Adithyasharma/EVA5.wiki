@@ -2,6 +2,7 @@
 1) What are Channels ?
 
 Channels are like containers stores specific information related to that channel.
+
 2) Why Kernels 3X3 ?
 
 To convolve on a complete image 3X3 kernels are ideal ones. We can use multiple 3X3 instead of a larger Kernel.
